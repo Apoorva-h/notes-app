@@ -38,7 +38,7 @@ A clean, fully functional note-taking app with tagging, search, and local persis
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/notes-app.git
+git clone https://github.com/Apoorva-h/notes-app.git
 cd notes-app
 
 # 2. Install dependencies
